@@ -61,7 +61,17 @@ nav a, .top-download, .demo-controls label {
   }
   .opening .hero .spread { width: 100%; padding: 0; border: 0; }
   .opening .hero h1 { margin: 0; font-size: clamp(5rem, 7.7vw, 8rem); }
-  .opening .portrait { width: min(100%, 350px); }
+  .opening .portrait {
+    width: min(100%, 460px);
+    aspect-ratio: 1.55;
+    position: relative;
+  }
+  .opening .portrait img {
+    position: absolute;
+    bottom: 0;
+    left: -12%;
+    width: 124%;
+  }
   .opening .hero-summary { margin-top: .35rem; }
   .opening .hero-summary p { max-width: 32ch; }
   .opening #editor {
