@@ -50,11 +50,11 @@ nav a, .top-download, .demo-controls label {
 
 @media (min-width: 960px) {
   .opening {
-    width: min(1600px, 94%);
+    width: min(1180px, 92%);
     margin: auto;
     padding: clamp(2.75rem, 5vw, 5.5rem) 0;
     display: grid;
-    grid-template-columns: minmax(0, .66fr) minmax(0, 1.65fr);
+    grid-template-columns: minmax(0, 460px) minmax(0, 640px);
     gap: clamp(1.75rem, 3vw, 3.5rem);
     align-items: center;
     border-bottom: 1px solid var(--line);
