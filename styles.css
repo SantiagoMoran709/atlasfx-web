@@ -47,3 +47,32 @@ nav a, .top-download, .demo-controls label {
 @media (max-width: 760px) {
   .hero-summary, .heading, .demo-controls { overflow-wrap: break-word; }
 }
+
+@media (min-width: 960px) {
+  .opening {
+    width: min(1440px, 92%);
+    margin: auto;
+    padding: clamp(2.75rem, 5vw, 5.5rem) 0;
+    display: grid;
+    grid-template-columns: minmax(0, .76fr) minmax(0, 1.5fr);
+    gap: clamp(2rem, 4vw, 5rem);
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .opening .hero .spread { width: 100%; padding: 0; border: 0; }
+  .opening .hero h1 { margin: 0; font-size: clamp(5rem, 7.7vw, 8rem); }
+  .opening .portrait { width: min(100%, 350px); }
+  .opening .hero-summary { margin-top: .35rem; }
+  .opening .hero-summary p { max-width: 32ch; }
+  .opening #editor {
+    border-radius: 14px;
+    background: linear-gradient(150deg, #302f2e, #131313 75%);
+    box-shadow: 0 16px 38px -20px #15151580;
+  }
+  .opening #editor .section { width: auto; padding: clamp(1.25rem, 2.2vw, 2.5rem); }
+  .opening .heading { display: block; margin-bottom: 1.25rem; }
+  .opening .heading h2 { font-size: clamp(2rem, 3vw, 3.5rem); }
+  .opening .heading > p { max-width: 55ch; margin-top: .65rem; color: #d0cecc; }
+  .opening .monitor img { border-radius: 7px; }
+  .opening .monitor span { position: static; display: block; text-align: right; background: transparent; padding: .7rem 0 0; }
+}
