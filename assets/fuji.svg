@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Monte Fuji y lago al amanecer">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142d3d"/><stop offset="1" stop-color="#527e81"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#355e68"/><stop offset="1" stop-color="#101f30"/></linearGradient>
+ <pattern id="grain" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 5h3m4 7h2m5-12h1M1 15h2" stroke="#fff" opacity=".08"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0h1280v720H0z"/>
+<circle cx="875" cy="236" r="105" fill="#ed9479"/>
+<path fill="#476974" d="M0 400l150-54 150 28 113-75 176 109 150-26 183-43 190 38 168-39v157H0z"/>
+<path fill="#203c4b" d="M124 490q163-69 252-150L603 130l50 1 197 198q119 108 271 157z"/>
+<path fill="#dae5d5" d="M451 271l152-141 50 1 139 140-71-30-44 9-37-36-39 25-41-5-69 42 9-24z"/>
+<path fill="#658989" opacity=".5" d="M603 130l-83 159-144 51 227-210zm50 1 86 161 111 37z"/>
+<path fill="#152e3b" d="M0 456q155 13 314 31t307 4q204-27 335-13t324-37v279H0z"/>
+<path fill="url(#water)" d="M0 503q214 5 415-4t369 1 496-9v229H0z"/>
+<g fill="none" stroke-linecap="round"><path stroke="#a0c9be" opacity=".34" d="M22 532h212m102 7h181m32-21h108m143 24h184m-855 28h103m72 9h289m-522 36h174m73 26h120m59-29h171m-515 83h228m137-19h169m66-69h226m-230 89h308"/><path stroke="#eb9c82" opacity=".6" d="M766 515h221m-187 11h153m-142 9h173m-147 15h89m-110 19h96m-51 15h88m-113 19h80"/></g>
+<path fill="#0d222d" d="M1060 555q45 11 101 0l-16 11h-66z"/><path stroke="#0d222d" stroke-width="4" d="M1110 553v-27m2 10 13 14"/>
+<path fill="url(#grain)" d="M0 0h1280v720H0z"/>
+</svg>
